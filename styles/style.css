@@ -11,7 +11,7 @@ body {
 
 #home {
     width: 100%;
-    background: url(/images/banner/banner2.png) no-repeat;
+    background: url(../images/banner/banner2.png) no-repeat;
     background-size: cover;
     height: 100vh;
 }
@@ -122,7 +122,7 @@ body {
     width: 1140px;
     height: 300px;
     margin: 0 auto;
-    background: url(/images/gradient2.png) no-repeat, url(/images/watch.png);
+    background: url(../images/gradient2.png) no-repeat, url(../images/watch.png);
     background-size: cover;
     align-content: center;
     padding-left: 64px;
